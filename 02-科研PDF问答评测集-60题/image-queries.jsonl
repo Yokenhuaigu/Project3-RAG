@@ -1,0 +1,10 @@
+{"id": "QA-04818-F1", "question": "Hybrid-Recast 的 Figure 2 右图中，接近水平的绿色缓存容量曲线在图例里对应哪种序列混合器？", "language": "zh", "query_image": "query-images/QA-04818-F1.png"}
+{"id": "QA-05245-F1", "question": "At 512 tokens in Figure 4 of the synchronous stream refinement paper, what per-token decode latency is printed on the uncached (red) curve?", "language": "en", "query_image": "query-images/QA-05245-F1.png"}
+{"id": "QA-05380-F1", "question": "EchoMem 的 Figure 3 中，在 200K–250K token 区间，哪一个系统的端到端得分落在约 50，而 PersonaMem-v2 约为 65？", "language": "zh", "query_image": "query-images/QA-05380-F1.png"}
+{"id": "QA-05680-F1", "question": "In Figure 3 of the Guará paper, which task in the left heatmap has the highest displayed score in the Guará column, and what is the score?", "language": "en", "query_image": "query-images/QA-05680-F1.png"}
+{"id": "QA-05772-F1", "question": "CommonsWire 的 Figure 2 按新闻发表年份画了堆叠柱状图。哪一年的柱子最高？", "language": "zh", "query_image": "query-images/QA-05772-F1.png"}
+{"id": "QA-05816-F1", "question": "At the rightmost reported amount of English training data in Figure 6 of the vocabulary-adaptation study, which vocabulary condition has the highest mean incremental R²?", "language": "en", "query_image": "query-images/QA-05816-F1.png"}
+{"id": "QA-06254-F1", "question": "SIMPLE Score 的 Figure 2 中，图例的「SIMPLE (this work)」用什么形状的标记表示？", "language": "zh", "query_image": "query-images/QA-06254-F1.png"}
+{"id": "QA-06456-F1", "question": "In the left half of Figure 2 of Evidential Graph Reasoning, what are the label and percentage of the third donut chart from the left?", "language": "en", "query_image": "query-images/QA-06456-F1.png"}
+{"id": "QA-06892-F1", "question": "GBR 论文的 Figure 4 里，GBR 相对 SetR-ZS 的 Recall@5 增益点估计最高的是哪一对检索器和基准？", "language": "zh", "query_image": "query-images/QA-06892-F1.png"}
+{"id": "QA-07339-F1", "question": "In panel C of Figure 4 of the long-context study, which evidence-selection method gives the largest NLL reduction for both the 4B and 14B models?", "language": "en", "query_image": "query-images/QA-07339-F1.png"}

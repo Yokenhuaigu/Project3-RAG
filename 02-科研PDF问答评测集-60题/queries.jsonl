@@ -1,0 +1,60 @@
+{"id": "QA-04818-T1", "question": "Hybrid-Recast 把 Qwen3-8B 转成混合模型后，有多少解码层保留 GQA，有多少改成 Mamba2？", "language": "zh"}
+{"id": "QA-04818-T2", "question": "How does Hybrid-Recast avoid sending full teacher logits between devices during distillation?", "language": "en"}
+{"id": "QA-04818-N1", "question": "What are the hidden size and MLP intermediate size of the converted Hybrid-Recast model in Table 2?", "language": "en"}
+{"id": "QA-04818-F1", "question": "Hybrid-Recast 的 Figure 2 右图中，接近水平的绿色缓存容量曲线在图例里对应哪种序列混合器？", "language": "zh"}
+{"id": "QA-04818-M1", "question": "In Hybrid-Recast, which distillation stage lets the student produce its own response prefixes, and how large is the hybrid model's per-request cache at 8,192 cached tokens?", "language": "en"}
+{"id": "QA-04818-U1", "question": "Hybrid-Recast 拟合出的混合模型在 Jetson Orin Nano 上做流式解码时，每秒能生成多少 token？", "language": "zh"}
+{"id": "QA-05245-T1", "question": "Why can a fixed wait-k policy misalign the decoder when applied to synchronous text stream refinement?", "language": "en"}
+{"id": "QA-05245-T2", "question": "同步文本流修订方法在推理时，观察到什么信号后会提交预测？", "language": "zh"}
+{"id": "QA-05245-N1", "question": "同步文本流修订论文的 Table 4 中，最终模型第二阶段训练的有效 batch size 和评估 batch size 分别是多少？", "language": "zh"}
+{"id": "QA-05245-F1", "question": "At 512 tokens in Figure 4 of the synchronous stream refinement paper, what per-token decode latency is printed on the uncached (red) curve?", "language": "en"}
+{"id": "QA-05245-M1", "question": "同步文本流修订的最终训练用了什么 GPU 配置？单张 H100 上开启编码器与解码器缓存并启用批处理时，推理吞吐是多少？", "language": "zh"}
+{"id": "QA-05245-U1", "question": "What per-token decode latency did the synchronous text stream refinement paper report on an Intel Arc A770 for its fully cached setting?", "language": "en"}
+{"id": "QA-05380-T1", "question": "EchoMem 中的隐式关联连接了哪两样东西，为什么称它为「隐式」？", "language": "zh"}
+{"id": "QA-05380-T2", "question": "In EchoMem, what reference condition is used to compute the Utilization Rate on fully delivered items?", "language": "en"}
+{"id": "QA-05380-N1", "question": "In EchoMem Table 2, what are PersonaMem-v2's EDR and end-to-end score on the main evaluation set?", "language": "en"}
+{"id": "QA-05380-F1", "question": "EchoMem 的 Figure 3 中，在 200K–250K token 区间，哪一个系统的端到端得分落在约 50，而 PersonaMem-v2 约为 65？", "language": "zh"}
+{"id": "QA-05380-M1", "question": "How many instances does the full EchoMem benchmark contain, and what conversation-history cutoff and instance count are used in its main experiment?", "language": "en"}
+{"id": "QA-05380-U1", "question": "EchoMem 的主实验单独报告了海湾阿拉伯语（Gulf Arabic）会话的 EDR 吗？若有，是多少？", "language": "zh"}
+{"id": "QA-05680-T1", "question": "Which checkpoint was used to initialize Guará 0.8B before Portuguese adaptation?", "language": "en"}
+{"id": "QA-05680-T2", "question": "Guará 论文为什么说 ENEM 和 OAB 的成绩不能证明模型能泛化到没见过的考试题？", "language": "zh"}
+{"id": "QA-05680-N1", "question": "Guará 的 Table 1 给结构化输出分配了多少序列化指令 token？该来源允许重复使用吗？", "language": "zh"}
+{"id": "QA-05680-F1", "question": "In Figure 3 of the Guará paper, which task in the left heatmap has the highest displayed score in the Guará column, and what is the score?", "language": "en"}
+{"id": "QA-05680-M1", "question": "Guará 的 Aurora-PT 持续预训练预算是多少 token？在之后的指令数据配比里，检索和有据问答又分了多少？", "language": "zh"}
+{"id": "QA-05680-U1", "question": "What inference energy per generated token on an Apple M4 Max does the Guará 0.8B study report?", "language": "en"}
+{"id": "QA-05772-T1", "question": "CommonsWire 每周维护语料时，对新增、被更正和被删除的原新闻分别做什么？", "language": "zh"}
+{"id": "QA-05772-T2", "question": "Which CommonsWire release file records the history of an individual article?", "language": "en"}
+{"id": "QA-05772-N1", "question": "In CommonsWire Table 3, which status is assigned to refused_requests, and how many registry rows have that reason?", "language": "en"}
+{"id": "QA-05772-F1", "question": "CommonsWire 的 Figure 2 按新闻发表年份画了堆叠柱状图。哪一年的柱子最高？", "language": "zh"}
+{"id": "QA-05772-M1", "question": "CommonsWire 0.3.0 的权利登记表共有多少条记录？实际存文章的 Parquet 分成多少个文件？", "language": "zh"}
+{"id": "QA-05772-U1", "question": "How many released articles in CommonsWire v0.3.0 came specifically from Reuters Connect as a registered source?", "language": "en"}
+{"id": "QA-05816-T1", "question": "二语词表适配研究中，STATIC 和 ADAPTIVE 都用联合训练的双语词表，两者在何时引入这个词表上有什么区别？", "language": "zh"}
+{"id": "QA-05816-T2", "question": "What two types of outcome does the vocabulary-adaptation study use to assess cross-lingual transfer?", "language": "en"}
+{"id": "QA-05816-N1", "question": "二语词表适配论文的 Table 2 中，完整 L2 学习带 L1 replay 时，Pico 和 GPT-2 各用多少个梯度累积步？", "language": "zh"}
+{"id": "QA-05816-F1", "question": "At the rightmost reported amount of English training data in Figure 6 of the vocabulary-adaptation study, which vocabulary condition has the highest mean incremental R²?", "language": "en"}
+{"id": "QA-05816-M1", "question": "In the vocabulary-adaptation paper, how does the MODULAR condition add the L2 vocabulary, and what sequence length was used for Pico in the full L2 run with L1 replay?", "language": "en"}
+{"id": "QA-05816-U1", "question": "二语词表适配论文的 CELER 评估中，Icelandic 母语组在 ADAPTIVE 条件下的平均 ΔR² 是多少？", "language": "zh"}
+{"id": "QA-06254-T1", "question": "What two quantities does the reference-free SIMPLE Score model predict together?", "language": "en"}
+{"id": "QA-06254-T2", "question": "SIMPLE Score 论文如何定义文本简化的目标？除了让文字更好读，还应保持什么？", "language": "zh"}
+{"id": "QA-06254-N1", "question": "Among the three proposed SIMPLE variants in Table 2, which has the highest sentence-level Pearson correlation on SimpEval 2022, and what is the value?", "language": "en"}
+{"id": "QA-06254-F1", "question": "SIMPLE Score 的 Figure 2 中，图例的「SIMPLE (this work)」用什么形状的标记表示？", "language": "zh"}
+{"id": "QA-06254-M1", "question": "SIMPLE 将可解释的质量分映射到什么区间？在 SimpEval 2022 的 Table 2 中，SIMPLE-large 的成对偏好排序准确率是多少？", "language": "zh"}
+{"id": "QA-06254-U1", "question": "What Kendall rank correlation did SIMPLE-large achieve on the paper's Bengali news simplification test?", "language": "en"}
+{"id": "QA-06456-T1", "question": "Evidential Graph Reasoning 的符号证据融合如果无法形成足以判定的结论，会怎样处理？", "language": "zh"}
+{"id": "QA-06456-T2", "question": "Which two original resources supply the raw documents used to construct the four fact-verification benchmark settings in Evidential Graph Reasoning?", "language": "en"}
+{"id": "QA-06456-N1", "question": "Evidential Graph Reasoning 的 Table 3 中，使用 GPT-4.1 时，H-GBF 在 Answer 列的准确率和 macro-F1 分别是多少？", "language": "zh"}
+{"id": "QA-06456-F1", "question": "In the left half of Figure 2 of Evidential Graph Reasoning, what are the label and percentage of the third donut chart from the left?", "language": "en"}
+{"id": "QA-06456-M1", "question": "For PubHealth in Evidential Graph Reasoning, what share of refuted claims had misleading majority retrieved evidence, and what macro-F1 did full H-GBF achieve with GPT-4.1?", "language": "en"}
+{"id": "QA-06456-U1", "question": "Evidential Graph Reasoning 论文中，使用 GPT-4.1 的完整 H-GBF 在 FEVEROUS 上的 macro-F1 是多少？", "language": "zh"}
+{"id": "QA-06892-T1", "question": "Why can an ordinary relevance reranker drop a useful later-hop passage, even when that passage is already in the retrieved pool, according to the Grounded-Bridge Reranking paper?", "language": "en"}
+{"id": "QA-06892-T2", "question": "GBR 识别出桥接实体后，第二阶段依据什么在候选池里找到相关段落？这个阶段还要调用大模型吗？", "language": "zh"}
+{"id": "QA-06892-N1", "question": "According to Table 3 of the Grounded-Bridge Reranking paper, how many evaluation queries and retrieval-corpus passages are listed for MultiHop-RAG?", "language": "en"}
+{"id": "QA-06892-F1", "question": "GBR 论文的 Figure 4 里，GBR 相对 SetR-ZS 的 Recall@5 增益点估计最高的是哪一对检索器和基准？", "language": "zh"}
+{"id": "QA-06892-M1", "question": "GBR 主实验通常先给重排器多少个候选段落？附录举出的 Erik Hort 例子里，哪个地点对应的后续段落仍不在候选池中？", "language": "zh"}
+{"id": "QA-06892-U1", "question": "What recall@5 did Grounded-Bridge Reranking report on ComplexWebQuestions with BM25 as the first-stage retriever?", "language": "en"}
+{"id": "QA-07339-T1", "question": "长上下文论文提出的 CPI 缩写展开是什么？它用什么信息论量来定义？", "language": "zh"}
+{"id": "QA-07339-T2", "question": "At fixed Contextual Predictive Information, what happens to the utilization gap when evidence order rises or distractors become answer-like?", "language": "en"}
+{"id": "QA-07339-N1", "question": "长上下文论文的 Table 2 中，自然载体评估使用哪三个上下文长度档位？", "language": "zh"}
+{"id": "QA-07339-F1", "question": "In panel C of Figure 4 of the long-context study, which evidence-selection method gives the largest NLL reduction for both the 4B and 14B models?", "language": "en"}
+{"id": "QA-07339-M1", "question": "In the one-bit-CPI XOR-share comparison, how much did the utilization gap grow in the 20M model? Separately, what mean held-out RMSE did the Gap predictor achieve in Table 4?", "language": "en"}
+{"id": "QA-07339-U1", "question": "这篇上下文预测信息论文的外部验证中，query-aware 证据选择在 L-Eval 上的最终分数是多少？", "language": "zh"}
