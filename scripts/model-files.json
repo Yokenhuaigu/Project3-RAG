@@ -3,7 +3,6 @@
     "name": "1219rag-part-01-of-05.zip",
     "size": 1554162184,
     "digest": "sha256:92144ff7056adf42f55b2bc3670155b972a77d6232919dd010305da030d6e79e",
-    "id": 904610861,
     "files": {
       "Qwen3-VL-Reranker-2B-nf4-workbench/chat_template.jinja": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
       "Qwen3-VL-Reranker-2B-nf4-workbench/config_sentence_transformers.json": "5583a19d9f4d7e6e91f44b1181b107de6f7f887822bfc3d9e8286f0f8ac579f2",
@@ -53,7 +52,6 @@
     "name": "1219rag-part-02-of-05.zip",
     "size": 1575788351,
     "digest": "sha256:f1228c6a34c4d158eaa8dca4d3592052264fe8718f3dbac8a1cd5da57ada8c1d",
-    "id": 904610854,
     "files": {
       "Qwen3-VL-Reranker-2B-nf4-workbench/model-00003.safetensors": "b4373b8e7d29b142f0682e7cd6a2ac694ea9d71d6b982dbfccc83b8dfacf0c9d",
       "finetuned-answer/standard.gguf": "ad1a9e2cd5904d9286ce06a15404320cf150534028c1148e6da03a189aa6b728",
@@ -64,7 +62,6 @@
     "name": "1219rag-part-03-of-05.zip",
     "size": 1554157927,
     "digest": "sha256:9f8554ed9b0fa48462a90b8f43be48593558bee70d1367a24ac9332975f7169a",
-    "id": 904610859,
     "files": {
       "Qwen3-VL-Reranker-2B-nf4-workbench/1_LogitScore/config.json": "73e3156450564d8a98b7e47bcf5aace0f29600828b51937da545571e84db3ff3",
       "Qwen3-VL-Reranker-2B-nf4-workbench/config.json": "bd3f11862317dfa2afab12528582dfca71b1b290b4db9a975a5cedfb896ce2c0",
@@ -94,7 +91,6 @@
     "name": "1219rag-part-04-of-05.zip",
     "size": 1554159208,
     "digest": "sha256:1763289d368eda5a6cef78261c698b7e21149945ec3a7a20efcaeae929aa7043",
-    "id": 904651110,
     "files": {
       "Qwen3-VL-Reranker-2B-nf4-workbench/README.md": "f5b8fb5e489fffb19561a523e081d28d2d46187079199ba2326c374efa662272",
       "Qwen3-VL-Reranker-2B-nf4-workbench/additional_chat_templates/reranker.jinja": "47c758cb74d7f1e20e22483949a5ba4c8c1f4515126ad173da1c63211f472aa7",
@@ -131,7 +127,6 @@
     "name": "1219rag-part-05-of-05.zip",
     "size": 1554162633,
     "digest": "sha256:b1a5b0a3d4e9de65c1361a5480dc175ca1a99a07111c936fb662006a4f2792c9",
-    "id": 904654696,
     "files": {
       "Qwen3-VL-Reranker-2B-nf4-workbench/.research-agent-quantized.json": "b47530fc23e3a66209b47b886d6ee1c1d7e1bf59e341f7b8c0c8d51984dfcf63",
       "Qwen3-VL-Reranker-2B-nf4-workbench/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",

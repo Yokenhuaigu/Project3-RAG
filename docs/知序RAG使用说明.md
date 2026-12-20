@@ -23,7 +23,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 
 ## 下载与重试
 
-- 安装时需要能访问 GitHub、Release 文件和 raw.githubusercontent.com。公开下载无需登录。
+- 模型和训练集通过 GitHub Release 的 HTTPS 直链下载。评测集从 `raw.githubusercontent.com` 按文件下载。三者均可匿名访问。
 - 网络中断后，在同一目录重新执行安装命令。脚本会跳过已校验的模型，尝试从 `.model-release` 中保留的进度续传。校验失败的分卷会重新下载，成功解压的分卷会自动清理。
 - 已有完整 `models` 目录时，脚本会先校验已有文件。修复个别损坏或缺失的文件时，只下载涉及的分卷。
 

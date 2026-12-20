@@ -2,7 +2,6 @@
 
 import hashlib
 import json
-import os
 import shutil
 import sys
 import time
@@ -13,7 +12,7 @@ from zipfile import BadZipFile, ZipFile
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSETS = "https://api.github.com/repos/LatentFoxDev/1219rag/releases/assets"
+MODEL_RELEASE = "https://github.com/LatentFoxDev/1219rag/releases/download/v1.0.0/"
 MARKER = ".research-agent-quantized.json"
 
 
@@ -38,30 +37,23 @@ def valid(path, expected):
 
 
 def transfer(asset, archive):
-    headers = {"Accept": "application/octet-stream", "Accept-Encoding": "identity"}
-    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
+    headers = {"Accept-Encoding": "identity"}
     offset = archive.stat().st_size if archive.exists() else 0
     if offset >= asset["size"]:
         return
-    # GitHub API 返回临时下载地址。只向实际文件服务器发送 Range。
-    with requests.get(f"{ASSETS}/{asset['id']}", headers=headers, stream=True,
-                      allow_redirects=False, timeout=(15, 60)) as response:
-        if response.status_code in (401, 403, 404):
-            raise RuntimeError(f"GitHub 返回 {response.status_code}。请检查仓库下载权限、令牌或访问频率。")
-        response.raise_for_status()
-        if response.is_redirect:
-            url = response.headers["Location"]
-            if not url.startswith("https://"):
-                raise RuntimeError("GitHub 返回的下载地址无效。")
-            headers = {"Accept-Encoding": "identity"}
-            if offset:
-                headers["Range"] = f"bytes={offset}-"
-            with requests.get(url, headers=headers, stream=True, timeout=(20, 90)) as source:
-                write_archive(source, asset, archive, offset)
-        else:
-            write_archive(response, asset, archive, 0)
+    if offset:
+        headers["Range"] = f"bytes={offset}-"
+    url = MODEL_RELEASE + asset["name"]
+    for _ in range(5):
+        with requests.get(url, headers=headers, stream=True, allow_redirects=False, timeout=(20, 90)) as response:
+            if response.is_redirect:
+                url = response.headers["Location"]
+                if not url.startswith("https://"):
+                    raise RuntimeError("GitHub 返回的下载地址无效。")
+                continue
+            write_archive(response, asset, archive, offset)
+            return
+    raise RuntimeError("模型下载重定向次数过多。")
 
 
 def write_archive(response, asset, archive, offset):
