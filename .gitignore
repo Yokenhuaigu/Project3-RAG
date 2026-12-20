@@ -28,3 +28,4 @@ models/
 *.tsbuildinfo
 *.egg-info/
 .model-release/
+/datasets/
