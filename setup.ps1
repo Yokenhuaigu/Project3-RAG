@@ -20,14 +20,16 @@ try {
     if ($LASTEXITCODE -ne 0) { throw '安装 PyTorch CUDA 依赖失败。' }
     & '.\.venv\Scripts\python.exe' -m pip install -e '.[multimodal,multimodal-quantization]' pyarrow
     if ($LASTEXITCODE -ne 0) { throw '安装多模态依赖失败。' }
-    & '.\.venv\Scripts\python.exe' -m scripts.verify_qwen_vl_nf4 --model-dir '.\models\Qwen3-VL-Reranker-2B-nf4-workbench' --refresh-timestamps
-    if ($LASTEXITCODE -ne 0) { throw '本地图文重排权重校验失败。' }
     Push-Location -LiteralPath 'frontend'
     try {
-        npm ci
+        npm.cmd ci
         if ($LASTEXITCODE -ne 0) { throw '前端依赖安装失败。' }
-        npm run build
+        npm.cmd run build
         if ($LASTEXITCODE -ne 0) { throw '前端构建失败。' }
     } finally { Pop-Location }
+    & '.\.venv\Scripts\python.exe' -m scripts.install_models
+    if ($LASTEXITCODE -ne 0) { throw '模型安装失败。请检查上方提示后重新执行 setup.ps1。' }
+    & '.\.venv\Scripts\python.exe' -m scripts.verify_qwen_vl_nf4 --model-dir '.\models\Qwen3-VL-Reranker-2B-nf4-workbench' --refresh-timestamps
+    if ($LASTEXITCODE -ne 0) { throw '本地图文重排权重校验失败。' }
     Write-Host '安装完成。双击 启动科研工作台.cmd 启动。'
 } finally { Pop-Location }

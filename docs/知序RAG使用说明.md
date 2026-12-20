@@ -2,13 +2,21 @@
 
 ## 安装
 
-1. 安装 Python 3.13、Node.js 22.12 或更新的 22.x 版本，以及支持 CUDA 12.8 的 NVIDIA 驱动。
-2. 将项目解压到本地文件夹，保留 `models` 目录。
-3. 在项目根目录打开 PowerShell，执行下面的命令。首次安装需联网下载 Python 和前端依赖，本地模型随项目提供。
+1. 在 Windows 上安装 64 位 Python 3.13、Node.js 22.12 或更新的 22.x 版本，以及支持 CUDA 12.8 的 NVIDIA 显卡驱动。安装 Python 时勾选加入 PATH，或启用 Python Launcher。
+2. 将源码包完整解压到可写的本地文件夹。建议为模型、安装缓存和软件依赖预留至少 25 GB 空间。运行工作台无需训练集和评测集。
+3. 进入包含 `setup.ps1` 的文件夹，在资源管理器地址栏输入 `powershell` 并按 Enter，执行以下命令。
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 ```
+
+脚本创建 Python 虚拟环境，安装 Python、PyTorch 和前端依赖，构建前端，再从 [GitHub Release v1.0.0](https://github.com/LatentFoxDev/1219rag/releases/tag/v1.0.0) 逐卷下载模型和推理运行库。首次模型下载约 7.8 GB，软件依赖另计。脚本核对 SHA-256，只将模型和运行库写入项目的 `models` 目录。看到“安装完成”后即可启动。
+
+## 下载与重试
+
+- 下载需要能访问 GitHub 和 Release 文件。私有仓库需要有读取权限的账号，脚本可读取当前 PowerShell 环境中的 `GH_TOKEN` 或 `GITHUB_TOKEN`。浏览器登录状态不会自动传给脚本。若出现 401、403 或 404，请核对访问权限、令牌和下载限制。
+- 网络中断后，在同一目录重新执行安装命令。脚本会跳过已校验的模型，尝试从 `.model-release` 中保留的进度续传。校验失败的分卷会重新下载，成功解压的分卷会自动清理。
+- 已有完整 `models` 目录时，脚本会先校验已有文件。修复个别损坏或缺失的文件时，只下载涉及的分卷。
 
 ## 完整启动
 
