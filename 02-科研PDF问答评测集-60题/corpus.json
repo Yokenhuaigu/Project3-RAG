@@ -1,0 +1,85 @@
+{
+  "project_id": "64dd954639a14fa59e775730c99c8113",
+  "documents": {
+    "2612.04818v1": {
+      "id": "aa101f79c40b4dfbaf82fe9fcc94ab47",
+      "title": "Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid",
+      "url": "https://arxiv.org/abs/2612.04818v1",
+      "posted": "3 Dec 2026",
+      "page_count": 16,
+      "sha256": "e32367480a202fd0c132820645ab4a579c0a6dc0ab9872fe7e78f61f721a4e6c"
+    },
+    "2612.05245v1": {
+      "id": "3f0a98669568445c9dcdecc85bd1756a",
+      "title": "Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training",
+      "url": "https://arxiv.org/abs/2612.05245v1",
+      "posted": "3 Dec 2026",
+      "page_count": 18,
+      "sha256": "9f7b1afe38e4f1c9eb02ce9655bdea153f0d8946495794192e073932430540ee"
+    },
+    "2612.05380v1": {
+      "id": "ebd0a71a861f44b9913a4b66882a907c",
+      "title": "EchoMem: Evaluating Implicit Associations in Long-Term Conversational Assistants",
+      "url": "https://arxiv.org/abs/2612.05380v1",
+      "posted": "3 Dec 2026",
+      "page_count": 22,
+      "sha256": "922dbbe7d049f0043a57914ee4bf2475c6b5e7e01ec733e6503515de157f955d"
+    },
+    "2612.05680v1": {
+      "id": "24b6fc05360f4bf39c1c2550af8ef205",
+      "title": "Guar\\'a 0.8B: A Small Language Model for Brazilian Contexts",
+      "url": "https://arxiv.org/abs/2612.05680v1",
+      "posted": "3 Dec 2026",
+      "page_count": 14,
+      "sha256": "3c807a51e30bee4fbaa4803ff5ecad1b3ea9da9cd8c32bfd5e68543ec5404a99"
+    },
+    "2612.05772v1": {
+      "id": "86168bc7e3794027bc5cc3eff1423227",
+      "title": "CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages",
+      "url": "https://arxiv.org/abs/2612.05772v1",
+      "posted": "3 Dec 2026",
+      "page_count": 15,
+      "sha256": "ae32948641a7be54efd28b3d43dbcc497eb808ec92c9f6d850aa16c5653bd9f1"
+    },
+    "2612.05816v1": {
+      "id": "dddd75b211824bec87ad15e1b984d2d4",
+      "title": "Vocabulary Adaptation for Modeling Cross-Lingual Transfer in Second Language Models",
+      "url": "https://arxiv.org/abs/2612.05816v1",
+      "posted": "3 Dec 2026",
+      "page_count": 19,
+      "sha256": "12cf19048b21a8c1e9f198da033da8d2926f0b38dfe7eb97c8772ccebf1f6354"
+    },
+    "2612.06254v1": {
+      "id": "fa4ee224a49a4d55886d93f9990767b9",
+      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "url": "https://arxiv.org/abs/2612.06254v1",
+      "posted": "3 Dec 2026",
+      "page_count": 19,
+      "sha256": "6aab03a6d178fc8738fb6ae536e08694dba210f8350d41c9001a3d96a6679d94"
+    },
+    "2612.06456v1": {
+      "id": "459bee353cc34a07878d0db058bb439c",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "url": "https://arxiv.org/abs/2612.06456v1",
+      "posted": "3 Dec 2026",
+      "page_count": 21,
+      "sha256": "8d3ed73790519ed3d05e391c1b9d055e2a2e24039de4527bbcf44cb5992a0130"
+    },
+    "2612.06892v1": {
+      "id": "52a37b0f4ca64d949f75e1d9a9395245",
+      "title": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
+      "url": "https://arxiv.org/abs/2612.06892v1",
+      "posted": "4 Dec 2026",
+      "page_count": 14,
+      "sha256": "01b6da947aa50dc9c35455eb829ec21a7c47aeab49f9577b2e65282a2681de91"
+    },
+    "2612.07339v1": {
+      "id": "fe009309566b41f59f25a7dd5f6541eb",
+      "title": "Equal Predictive Information, Unequal Context Utilization: Evidence Structure in Long-Context Language Models",
+      "url": "https://arxiv.org/abs/2612.07339v1",
+      "posted": "4 Dec 2026",
+      "page_count": 9,
+      "sha256": "6f5fa749002640e82f066461923ad99ca8af39b08cb2f16d38e566b2e5fcb518"
+    }
+  }
+}

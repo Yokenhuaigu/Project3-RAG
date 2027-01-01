@@ -1,0 +1,9 @@
+* text=auto
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.html text eol=lf
+
+# Preserve the bytes of frozen evaluation files and the training manifest.
+/02-*/* -text
+/02-*/** -text
+/01-*/训练数据清单.json -text

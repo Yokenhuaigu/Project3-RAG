@@ -1,0 +1,15 @@
+{
+  "data_sha256": "d8d75c5e5e17007c61be77ac0431e064bb10bc7269f479a782f87026ac7e9303",
+  "base": "Qwen/Qwen3.5-2B",
+  "adapter": "finetune/reference/consistency/step-0250",
+  "server_model": "",
+  "server_identity": "",
+  "prompt_profile": "concise",
+  "image_position": "first",
+  "post_review": false,
+  "max_image_pixels": 458752,
+  "max_new_tokens": 320,
+  "device": "cuda:0",
+  "rows": 60,
+  "workers": 1
+}

@@ -1,0 +1,15 @@
+{
+  "data_sha256": "abb3b21b86fb7e03056c8fa2b04a6c1056d906556021db077df7963e0f9aeff3",
+  "base": "Qwen/Qwen3.5-2B",
+  "adapter": null,
+  "server_model": "",
+  "server_identity": "",
+  "prompt_profile": "concise",
+  "image_position": "first",
+  "post_review": false,
+  "max_image_pixels": 458752,
+  "max_new_tokens": 320,
+  "device": "cuda:0",
+  "rows": 60,
+  "workers": 1
+}

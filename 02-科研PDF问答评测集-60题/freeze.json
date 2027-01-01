@@ -1,0 +1,36 @@
+{
+  "dataset": "论文循证问答留出评测 2026-12-07",
+  "papers": 10,
+  "pdf_pages": 167,
+  "questions": 60,
+  "question_counts": {
+    "正文": 20,
+    "表格": 10,
+    "图表": 10,
+    "跨页": 10,
+    "无答案": 10
+  },
+  "answerable_questions": 50,
+  "language_counts": {
+    "zh": 30,
+    "en": 30
+  },
+  "image_query_pairs": 10,
+  "sha256": {
+    "papers.json": "345fffc2238c2dfe204f1e255bb47219ffc395143341350f0b334b12f96f9dfe",
+    "queries.jsonl": "f2e71314b1aa16def52048d3dfc72a4168b0408620dc9b9bdb1cc8645295a5e4",
+    "judgments.jsonl": "c551063b8bd0f4d965c21e5d9e56aa71a0b4ebc9c9d714e08e1a6981ab422571",
+    "image-queries.jsonl": "defb8a119d1c1aa957adb294eb78c07e610473590bf3ce4c36ed097fc8ba17c8",
+    "validation/annotations.psv": "d79ca144088cb372ca20e018b21b79e2dd7ec115af240f1e6fa248bd0f8a6a1e",
+    "query-images/QA-04818-F1.png": "059bc296930698319832c265c7e76eebf5261bb6e456e9640a91f68fb433e5b4",
+    "query-images/QA-05245-F1.png": "ce50088860fdfb14c0173116e9524610232560aa584d9770462d5875f6f4956f",
+    "query-images/QA-05380-F1.png": "90a15fd9cbf478e6ab638ef4dad76576cd111bf419268e5a365251fdd178d9de",
+    "query-images/QA-05680-F1.png": "ba241026bb0d641f045abd4abf04b6385b30a2c76f32803d72ce566ac934c7f1",
+    "query-images/QA-05772-F1.png": "683b9b3bb9d2a1ae5d8e402b7cf1b0a9116f1b5aef933fca6c364baffe9e1217",
+    "query-images/QA-05816-F1.png": "5a4610938217aa26823066e2494c7e924b2847bcc3538fa367996f9272830ea3",
+    "query-images/QA-06254-F1.png": "33e827d15c47256088770773e6f48e22765db890232b766b58adb42cbee0a3be",
+    "query-images/QA-06456-F1.png": "888ccdafde66460d636726dcd30c97424a3aaa93d8dbdb9a7cec67b1b1b180c4",
+    "query-images/QA-06892-F1.png": "16853120b069b439f42af1d610a6e5d40dab04dacd0b3eee08cc0ef3df36372e",
+    "query-images/QA-07339-F1.png": "50eb03e2f354ac7b75f4ba7c8755245c64a5b0ff8be4c4f98edf863d1ec22eb7"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "expected_total_rows": 7864,
+  "training_data_sha256": "97f55dcf95acfce510e99b3043913632a39f0c87524f0a6220c8647293644b73",
+  "expected_sources": [
+    {
+      "file": "controlled/samples.jsonl",
+      "type": "controlled",
+      "sha256": "3b2824007b5fe6797c4931a4a3b002fe019cc7ea27f3a07b3c24eb1105a8a877",
+      "expected_rows": 4900,
+      "included": true
+    },
+    {
+      "file": "real.jsonl",
+      "type": "real_top8",
+      "sha256": "b4f5b00b194e394e8e08a221f5e3938643b7d7d953019aee27e3f854b6111a39",
+      "expected_rows": 2620,
+      "included": true
+    },
+    {
+      "file": "real-swaps.jsonl",
+      "type": "controlled_page_swap",
+      "sha256": "78e5c3c0176298ffb658e32521f52d6ae451eecaebe3b13636fc97a470205dc5",
+      "expected_rows": 344,
+      "included": true
+    }
+  ]
+}

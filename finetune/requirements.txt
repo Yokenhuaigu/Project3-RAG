@@ -1,0 +1,10 @@
+transformers==5.15.1
+tokenizers==0.22.2
+accelerate==1.16.0
+peft==0.22.0
+# Optional acceleration on Linux: python -m pip install fla-core==0.5.2
+pillow==11.1.0
+einops
+pydantic>=2.6,<3
+filelock
+numpy
